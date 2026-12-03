@@ -1,0 +1,1 @@
+"""Translator of the educational configuration language to YAML."""
